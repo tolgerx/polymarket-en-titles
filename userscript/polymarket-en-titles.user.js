@@ -15,6 +15,10 @@
 // @description:zh-TW 在 Polymarket 所有非英文介面下，保留本地化導覽與交易按鈕，高速將盤口標題、子市場選項名與規則正文精準還原為英文原文。
 // @description:ja    Polymarketの日本語など非英語UIで、ナビゲーションや取引UIを保ったままマーケットタイトル・選択肢・ルール原文を英語に戻します。
 // @description:ko    Polymarket 비영어 UI에서 로컬 내비게이션과 거래 버튼을 유지한 채 마켓 제목, 옵션 이름, 규칙 원문을 영어로 복원합니다.
+// @description:es    Restaura los títulos originales en inglés de mercados, opciones y reglas en Polymarket manteniendo la interfaz y los botones de trading en español.
+// @description:fr    Restaure les titres originaux en anglais des marchés, options et règles sur Polymarket tout en conservant l'interface et les boutons de trading en français.
+// @description:de    Stellt originale englische Markttitel, Optionen und Regeln auf Polymarket wieder her und behält die deutsche Benutzeroberfläche sowie Trading-Buttons bei.
+// @description:ru    Восстанавливает оригинальные английские названия рынков, исходов и правил на Polymarket, сохраняя русскоязычный интерфейс и кнопки торговли.
 // @homepageURL  https://github.com/tolgerx/polymarket-en-titles
 // @supportURL   https://github.com/tolgerx/polymarket-en-titles/issues
 // @updateURL    https://raw.githubusercontent.com/tolgerx/polymarket-en-titles/main/userscript/polymarket-en-titles.user.js

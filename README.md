@@ -8,9 +8,9 @@
 
 ### Before / After 实测对比
 
-![Jensen Huang out as NVIDIA CEO comparison](promo/compare_1_jensen_1280x800.png)
+![Jensen Huang out as NVIDIA CEO comparison](assets/compare_1_jensen_1280x800.png)
 
-![Will P vs BQP be solved by comparison](promo/compare_2_p_vs_bqp_1280x800.png)
+![Will P vs BQP be solved by comparison](assets/compare_2_p_vs_bqp_1280x800.png)
 
 ---
 

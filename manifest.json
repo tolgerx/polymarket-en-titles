@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Polymarket English Titles",
+  "version": "2.1.0",
+  "description": "Restore original English market titles, outcome labels, and rules on any non-English Polymarket UI (中文/日本語/한국어/Español/Français/Deutsch/Русский/العربية & more) while keeping localized navigation and trading UI intact.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://gamma-api.polymarket.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://polymarket.com/*", "https://www.polymarket.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
